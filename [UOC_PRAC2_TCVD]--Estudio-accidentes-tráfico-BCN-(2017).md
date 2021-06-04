@@ -12,9 +12,9 @@ La práctica ha sido implementada por ***Victor María Cardoner Alvarez*** y ***
 
 * **img/map.png**: Imagen resultante con representación gráfica del dataset
 
-* **html/map.html**: Fichero html para explorar el dataset en mapa interactivo
+* **html/map_full.html**: Fichero html para explorar el dataset en mapa interactivo
 
-* **html/map_reduced.html**: Fichero html para explorar el dataset en mapa interactivo - agrupado en *bins* de 15x15
+* **html/map.html**: Fichero html para explorar el dataset en mapa interactivo - agrupado en *bins* de 15x15
 
 * **pdf/Memoria_PRAC2.pdf**: Memoria PDF de la práctica
 
