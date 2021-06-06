@@ -10,11 +10,23 @@ La práctica ha sido implementada por ***Victor María Cardoner Alvarez*** y ***
 
 * **src/PRAC2_accidents17.html**: Export resultante del proceso en R de tratamiento del dataset
 
-* **img/map.png**: Imagen resultante con representación gráfica del dataset
+* **img/map.png**: Imagen resultante con representación gráfica del dataset - agrupado en *grid* de 15x15 en coordenadas
 
-* **html/map_full.html**: Fichero html para explorar el dataset en mapa interactivo
+* **img/map_victims.png**: Imagen resultante con representación gráfica de accidentes con victimas - agrupado en *grid* de 30x30 en coordenadas
 
-* **html/map.html**: Fichero html para explorar el dataset en mapa interactivo - agrupado en *bins* de 15x15
+* **img/map_multipleAcc.png**: Imagen resultante con representación gráfica de accidentes con varios vehículos implicados - agrupado en *grid* de 30x30 en coordenadas
+
+* **img/map_diaNoche.png**: Imagen resultante con representación gráfica de accidentes en horario diurno/nocturno - agrupado en *grid* de 30x30 en coordenadas
+
+* **html/map_raw.html**: Fichero html para explorar el dataset completo en mapa interactivo
+
+* **html/map.html**: Fichero html para explorar el dataset en mapa interactivo - agrupado en *grid* de 15x15 en coordenadas
+
+* **html/map_victims.html**: Fichero html para explorar los registros de accidentes con victimas en mapa interactivo - agrupado en *grid* de 30x30 en coordenadas
+
+* **html/map_multipleAcc.html**: Fichero html para explorar los registros de accidentes con varios vehículos implicados en mapa interactivo - agrupado en *grid* de 30x30 en coordenadas
+
+* **html/map_diaNoche.html**: Fichero html para explorar los registros de accidentes en horario diurno/nocturno en mapa interactivo - agrupado en *grid* de 30x30 en coordenadas
 
 * **pdf/Memoria_PRAC2.pdf**: Memoria PDF de la práctica
 
