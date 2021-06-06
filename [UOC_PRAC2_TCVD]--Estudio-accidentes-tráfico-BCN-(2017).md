@@ -6,9 +6,13 @@ La práctica ha sido implementada por ***Victor María Cardoner Alvarez*** y ***
 
 ## **Ficheros de la entrega**
 
+### **Código**
+
 * **src/PRAC2_accidents17.rmd**: Fichero RMarkdown con el código implementado en R para el tratamiento y transformación del dataset
 
 * **src/PRAC2_accidents17.html**: Export resultante del proceso en R de tratamiento del dataset
+
+## **Imágenes**
 
 * **img/map.png**: Imagen resultante con representación gráfica del dataset - agrupado en *grid* de 15x15 en coordenadas
 
@@ -17,6 +21,8 @@ La práctica ha sido implementada por ***Victor María Cardoner Alvarez*** y ***
 * **img/map_multipleAcc.png**: Imagen resultante con representación gráfica de accidentes con varios vehículos implicados - agrupado en *grid* de 30x30 en coordenadas
 
 * **img/map_diaNoche.png**: Imagen resultante con representación gráfica de accidentes en horario diurno/nocturno - agrupado en *grid* de 30x30 en coordenadas
+
+### **Ficheros HTML**
 
 * **html/map_raw.html**: Fichero html para explorar el dataset completo en mapa interactivo
 
@@ -27,6 +33,8 @@ La práctica ha sido implementada por ***Victor María Cardoner Alvarez*** y ***
 * **html/map_multipleAcc.html**: Fichero html para explorar los registros de accidentes con varios vehículos implicados en mapa interactivo - agrupado en *grid* de 30x30 en coordenadas
 
 * **html/map_diaNoche.html**: Fichero html para explorar los registros de accidentes en horario diurno/nocturno en mapa interactivo - agrupado en *grid* de 30x30 en coordenadas
+
+### **Memoria y Dataset generado**
 
 * **pdf/Memoria_PRAC2.pdf**: Memoria PDF de la práctica
 
